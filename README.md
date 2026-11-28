@@ -7,11 +7,11 @@ React·Next.js로 제품을 만들고, 개발하면서 겪은 문제를 측정�
 ### 📝 최근 글
 
 <!-- BLOG-POST-LIST:START -->
+- [자바스크립트는 싱글 스레드인데 비동기 작업을 어떻게 처리할까?](https://www.geonoooo.dev/posts/javascript-event-loop)
 - [디자인 시스템을 만든다면 어떻게 만들까? Tailwind v4 토큰과 다크 모드](https://www.geonoooo.dev/posts/design-tokens-without-borders)
 - [vercel 정지 풀기](https://www.geonoooo.dev/posts/vercel-hobby-paused-by-visitor-counter)
 - [props가 바뀌었는데 useState는 왜 그대로일까?](https://www.geonoooo.dev/posts/prop-changed-but-state-didnt)
 - [아니 근데 액세스 토큰을 메모리에 저장하면 로그인이 풀리는데요?](https://www.geonoooo.dev/posts/access-token-in-memory-and-refresh)
-- [Next.js View Transition을 적용했다가 걷어낸 이유](https://www.geonoooo.dev/posts/page-transition-without-view-transitions)
 <!-- BLOG-POST-LIST:END -->
 
 ### 💼 경력
